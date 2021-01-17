@@ -45,7 +45,7 @@ import (
 Symptom: `could not import errors (cannot find package "errors" in any of 
 c:\go\src\errors (from $GOROOT)...)`
 在VS Code中，import 标准库出现如上报错，或已经确认在`$GOROOT\src`和`$GOPATH\src`和`\Users\<userName>\go\src`中存在指定的文件夹，但是仍然报无法找到包的错误。
-
+![图3](https://img-blog.csdnimg.cn/20210117105448538.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3preWFwcGxl,size_16,color_FFFFFF,t_70)
 Cause: 查看发现自定义包文件夹下每个*.go文件首行的package <包名>有不一样的。
 
 Solution: 同一包文件夹下不同*.go文件中package包名要求相同。
