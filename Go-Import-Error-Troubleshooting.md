@@ -12,7 +12,7 @@ Go Import
 
 可见对于自定义的GOPATH中，我们需要创建一个src文件夹(其实应该同时创建3个文件夹bin, pkg, src)，然后在src中创建不同project的文件夹，每个project中再创建3个文件夹(bin,pkg,src)。  
 
-对于自定义的包文件夹通常创建在`<GOPATH>/<projectName>/src`文件夹中，例如：  
+对于自定义的包文件夹通常创建在`<GOPATH>/src/<projectName>/src`文件夹中，例如：  
 ![](https://raw.githubusercontent.com/wiki/aigolang/golang/images/project1.jpg)  
 图1中，util为自定义包文件夹，其中包含多个*.go文件，每个*.go文件包含不同功能函数，当main.go中调用自定义包中不同*.go文件中的这些函数时，只要在main.go中import包路径即可：
 
